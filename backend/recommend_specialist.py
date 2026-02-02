@@ -48,12 +48,7 @@ def recommend_specialists(symptoms):
     
     response= client.models.generate_content(
         model=MODEL_NAME,
-        contents=prompt,
-        # config=types.generateContentConfig(
-        #     thinking_config=types.thinkingConfig(
-        #         thinking_level=types.ThinkingLevel.HIGH
-        #     )
-        # )
+        contents=prompt
     )
 
     raw_output = response.text
